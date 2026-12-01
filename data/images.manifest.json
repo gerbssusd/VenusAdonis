@@ -1,0 +1,408 @@
+{
+  "_readme": "Single source of truth for every image in the decks. scripts/fetch_images.py reads this file, downloads each image into public/images/, and writes the resolved source URL and license back into the 'resolved' block. components/ImageCredits.vue reads the same file to print MLA image credits, so credits always match what was actually downloaded. Edit 'commons_title' or 'query' if a download picks the wrong file.",
+  "images": [
+    {
+      "id": "quarto1593",
+      "file": "quarto-1593-title.jpg",
+      "creator": "Shakespeare, William",
+      "title": "Venus and Adonis, title page of the first quarto",
+      "date": "1593",
+      "medium": "Printed book",
+      "institution": "Bodleian Library, University of Oxford",
+      "commons_title": "File:Shakespeare-Venus-und-Adonis-1593.jpg",
+      "query": "Venus and Adonis 1593 title page",
+      "decks": [
+        "day1"
+      ]
+    },
+    {
+      "id": "stationers",
+      "file": "stationers-register-1593.jpg",
+      "creator": "Worshipful Company of Stationers",
+      "title": "Stationers’ Register entry for Venus and Adonis, Liber B, fol. 297v",
+      "date": "18 April 1593",
+      "medium": "Manuscript",
+      "institution": "Stationers’ Company, London",
+      "page_url": "https://shakespearedocumented.folger.edu/node/109",
+      "page_image_index": 0,
+      "license_note": "CC BY-NC 4.0 (Stationers’ Company, via Shakespeare Documented)",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "Stationers’ Register entry for Venus and Adonis, Liber B, fol. 297v",
+        "source_url": "https://shakespearedocumented.folger.edu/node/109",
+        "license": "CC BY-NC 4.0 (Stationers’ Company, via Shakespeare Documented)",
+        "artist": "",
+        "credit": "Stationers’ Company, London"
+      }
+    },
+    {
+      "id": "reynolds_letter",
+      "file": "reynolds-letter-1593.jpg",
+      "creator": "Reynolds, William",
+      "title": "Letter to the citizens of London, Lansdowne MS 99/31, fol. 86v",
+      "date": "1593",
+      "medium": "Manuscript",
+      "institution": "British Library, London",
+      "direct_url": "https://shakespearedocumented.folger.edu/sites/default/files/styles/max_width/public/document-images/T00018-83.jpg?itok=FCjnzyc_",
+      "page_url": "https://shakespearedocumented.folger.edu/resource/document/william-reynolds-account-venus-and-adonis",
+      "page_image_index": 9,
+      "license_note": "Public Domain Mark (British Library, via Shakespeare Documented)",
+      "decks": [
+        "day3"
+      ],
+      "resolved": {
+        "title": "Letter to the citizens of London, Lansdowne MS 99/31, fol. 86v",
+        "source_url": "https://shakespearedocumented.folger.edu/resource/document/william-reynolds-account-venus-and-adonis",
+        "license": "Public Domain Mark (British Library, via Shakespeare Documented)",
+        "artist": "",
+        "credit": "British Library, London"
+      }
+    },
+    {
+      "id": "folger1599",
+      "file": "folger-1599-title.jpg",
+      "creator": "Shakespeare, William",
+      "title": "Venus and Adonis, sixth edition, title page (STC 22358a)",
+      "date": "1599",
+      "medium": "Printed book",
+      "institution": "Folger Shakespeare Library, Washington, DC",
+      "page_url": "https://shakespearedocumented.folger.edu/resource/document/venus-and-adonis-sixth-edition",
+      "query": "Venus and Adonis 1599 Leake title page Folger",
+      "license_note": "Folger images CC BY-SA 4.0",
+      "decks": [
+        "day3"
+      ],
+      "page_image_index": 0,
+      "resolved": {
+        "title": "Venus and Adonis, sixth edition, title page (STC 22358a)",
+        "source_url": "https://shakespearedocumented.folger.edu/resource/document/venus-and-adonis-sixth-edition",
+        "license": "Folger images CC BY-SA 4.0",
+        "artist": "",
+        "credit": "Folger Shakespeare Library, Washington, DC"
+      }
+    },
+    {
+      "id": "titian",
+      "file": "titian-venus-adonis.jpg",
+      "creator": "Titian",
+      "title": "Venus and Adonis",
+      "date": "1554",
+      "medium": "Oil on canvas",
+      "institution": "Museo del Prado, Madrid",
+      "query": "Titian Venus and Adonis Prado",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "File:Venus and Adonis by Titian.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Venus_and_Adonis_by_Titian.jpg",
+        "license": "Public domain",
+        "artist": "Titian",
+        "credit": "[2]"
+      }
+    },
+    {
+      "id": "rubens",
+      "file": "rubens-venus-adonis.jpg",
+      "creator": "Rubens, Peter Paul",
+      "title": "Venus and Adonis",
+      "date": "mid- or late 1630s",
+      "medium": "Oil on canvas",
+      "institution": "Metropolitan Museum of Art, New York",
+      "query": "Rubens Venus and Adonis Metropolitan Museum",
+      "decks": [
+        "day3"
+      ],
+      "resolved": {
+        "title": "File:Venus and Adonis by Peter Paul Rubens at Metropolitan Museum of Art.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Venus_and_Adonis_by_Peter_Paul_Rubens_at_Metropolitan_Museum_of_Art.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Yair Haklai",
+        "credit": "Own work"
+      }
+    },
+    {
+      "id": "botticelli_mars",
+      "file": "botticelli-venus-mars.jpg",
+      "creator": "Botticelli, Sandro",
+      "title": "Venus and Mars",
+      "date": "c. 1485",
+      "medium": "Tempera and oil on poplar",
+      "institution": "National Gallery, London",
+      "query": "Botticelli Venus and Mars National Gallery",
+      "decks": [
+        "day5"
+      ],
+      "resolved": {
+        "title": "File:Venus and Mars National Gallery.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Venus_and_Mars_National_Gallery.jpg",
+        "license": "Public domain",
+        "artist": "Sandro Botticelli",
+        "credit": "National Gallery, UK"
+      }
+    },
+    {
+      "id": "sacred_profane",
+      "file": "titian-sacred-profane-love.jpg",
+      "creator": "Titian",
+      "title": "Sacred and Profane Love",
+      "date": "c. 1514",
+      "medium": "Oil on canvas",
+      "institution": "Galleria Borghese, Rome",
+      "query": "Titian Sacred and Profane Love Borghese",
+      "decks": [
+        "day5"
+      ],
+      "resolved": {
+        "title": "File:Copy by Friedrich Bury of part of Titan sacred an profane love at at Goethes Wohnhaus.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Copy_by_Friedrich_Bury_of_part_of_Titan_sacred_an_profane_love_at_at_Goethes_Wohnhaus.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Yair-haklai",
+        "credit": "Own work"
+      }
+    },
+    {
+      "id": "southampton",
+      "file": "southampton-portrait.jpg",
+      "creator": "Unknown artist",
+      "title": "Henry Wriothesley, 3rd Earl of Southampton",
+      "date": "c. 1590–1593",
+      "medium": "Oil on panel",
+      "institution": "Cobbe Collection, Hatchlands Park",
+      "query": "Henry Wriothesley 3rd Earl of Southampton portrait young",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "File:Henry Wriothesley, 3rd Earl of Southampton (3773674928).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Wriothesley,_3rd_Earl_of_Southampton_(3773674928).jpg",
+        "license": "Public domain",
+        "artist": "After Michiel Jansz. van Mierevelt",
+        "credit": "Henry Wriothesley, 3rd Earl of Southampton"
+      }
+    },
+    {
+      "id": "bulfinch_cover",
+      "file": "bulfinch-standard-ebooks-cover.jpg",
+      "creator": "Standard Ebooks",
+      "title": "Cover of Bulfinch’s Mythology (Standard Ebooks edition)",
+      "date": "2024",
+      "medium": "Ebook cover (public domain artwork)",
+      "institution": "Standard Ebooks",
+      "direct_url": "https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology/downloads/cover.jpg",
+      "query": "Bulfinch Age of Fable illustration Venus Adonis",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "Cover of Bulfinch’s Mythology (Standard Ebooks edition)",
+        "source_url": "https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology",
+        "license": "Public domain (CC0)",
+        "artist": "",
+        "credit": "Standard Ebooks"
+      }
+    },
+    {
+      "id": "anemone",
+      "file": "anemone-coronaria.jpg",
+      "creator": "Wikimedia Commons contributor",
+      "title": "Anemone coronaria (the windflower)",
+      "date": "n.d.",
+      "medium": "Photograph",
+      "institution": "Wikimedia Commons",
+      "query": "Anemone coronaria red flower",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "File:Red Anemone coronaria in Jordan.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Red_Anemone_coronaria_in_Jordan.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "JeedaGhazal",
+        "credit": "Own work"
+      }
+    },
+    {
+      "id": "whitney",
+      "file": "whitney-de-morte-et-amore.jpg",
+      "creator": "Whitney, Geffrey",
+      "title": "“De morte, et amore: Iocosum,” from A Choice of Emblemes, p. 132",
+      "date": "1586",
+      "medium": "Woodcut emblem",
+      "institution": "Leyden: Christopher Plantin; copy at University of Illinois, via Internet Archive",
+      "decks": [
+        "day5"
+      ],
+      "commons_search": [
+        "incategory:\"Choice_of_Emblemes_(1586)\" Mors",
+        "incategory:\"Choice_of_Emblemes_(1586)\" morte amore",
+        "incategory:\"Choice_of_Emblemes_(1586)\" Cupid"
+      ],
+      "require": "(?i)\\bmors\\b|de morte|morte, *(et|&) *amore",
+      "archive_item": "choiceofemblemes00whit",
+      "archive_page": "132",
+      "resolved": {
+        "title": "“De morte, et amore: Iocosum,” from A Choice of Emblemes, p. 132",
+        "source_url": "https://archive.org/details/choiceofemblemes00whit/page/132",
+        "license": "Public domain",
+        "artist": "",
+        "credit": "Internet Archive"
+      }
+    },
+    {
+      "id": "castiglione",
+      "file": "raphael-castiglione.jpg",
+      "creator": "Raphael",
+      "title": "Portrait of Baldassare Castiglione",
+      "date": "c. 1514–1515",
+      "medium": "Oil on canvas",
+      "institution": "Musée du Louvre, Paris",
+      "query": "Raphael Portrait of Baldassare Castiglione Louvre",
+      "decks": [
+        "day5"
+      ],
+      "resolved": {
+        "title": "File:0 Le portrait de Baldassare Castiglione de Raphaël commenté - Louvre-Lens.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:0_Le_portrait_de_Baldassare_Castiglione_de_Rapha%C3%ABl_comment%C3%A9_-_Louvre-Lens.JPG",
+        "license": "CC BY 3.0",
+        "artist": "Jean-Pol GRANDMONT",
+        "credit": "Self-photographed"
+      }
+    },
+    {
+      "id": "ficino",
+      "file": "ficino-bust.jpg",
+      "creator": "Ferrucci, Andrea",
+      "title": "Monument to Marsilio Ficino",
+      "date": "1521",
+      "medium": "Marble",
+      "institution": "Florence Cathedral",
+      "query": "Marsilio Ficino bust Florence Cathedral",
+      "decks": [
+        "day5"
+      ]
+    },
+    {
+      "id": "old_st_pauls",
+      "file": "hollar-old-st-pauls.jpg",
+      "creator": "Hollar, Wenceslaus",
+      "title": "Old St Paul’s Cathedral, from the north",
+      "date": "1658",
+      "medium": "Etching",
+      "institution": "Wikimedia Commons",
+      "query": "Wenceslaus Hollar Old St Paul's Cathedral north",
+      "decks": [
+        "day3"
+      ],
+      "resolved": {
+        "title": "File:Wenceslas Hollar - St Paul's. North side (State 1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_St_Paul%27s._North_side_(State_1).jpg",
+        "license": "Public domain",
+        "artist": "Wenceslaus Hollar",
+        "credit": "Artwork from University of Toronto Wenceslaus Hollar Digital Collection\nScanned by University of Toronto\nHigh-resolution version extracted using custom tool by User:Dcoetzee"
+      }
+    },
+    {
+      "id": "ditchley",
+      "file": "ditchley-portrait.jpg",
+      "creator": "Gheeraerts, Marcus, the Younger",
+      "title": "Queen Elizabeth I (The Ditchley Portrait)",
+      "date": "c. 1592",
+      "medium": "Oil on canvas",
+      "institution": "National Portrait Gallery, London",
+      "query": "Ditchley portrait Elizabeth I Gheeraerts",
+      "decks": [
+        "day3"
+      ],
+      "resolved": {
+        "title": "File:Queen Elizabeth I ('The Ditchley portrait') by Marcus Gheeraerts the Younger.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_I_(%27The_Ditchley_portrait%27)_by_Marcus_Gheeraerts_the_Younger.jpg",
+        "license": "Public domain",
+        "artist": "Marcus Gheeraerts the Younger",
+        "credit": "one or more third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reproduction thereof. This may be due to recogn"
+      }
+    },
+    {
+      "id": "hyacinth",
+      "file": "tiepolo-death-of-hyacinth.jpg",
+      "creator": "Tiepolo, Giovanni Battista",
+      "title": "The Death of Hyacinth",
+      "date": "1752–1753",
+      "medium": "Oil on canvas",
+      "institution": "Museo Nacional Thyssen-Bornemisza, Madrid",
+      "query": "Tiepolo Death of Hyacinth Thyssen",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "File:Giambattista Tiepolo - The Death of Hyacinthus - Google Art Project.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Giambattista_Tiepolo_-_The_Death_of_Hyacinthus_-_Google_Art_Project.jpg",
+        "license": "Public domain",
+        "artist": "Giovanni Battista Tiepolo",
+        "credit": "Google Arts & Culture  — 7QFaUSEq-pbu8w"
+      }
+    },
+    {
+      "id": "pygmalion",
+      "file": "gerome-pygmalion-galatea.jpg",
+      "creator": "Gérôme, Jean-Léon",
+      "title": "Pygmalion and Galatea",
+      "date": "c. 1890",
+      "medium": "Oil on canvas",
+      "institution": "Metropolitan Museum of Art, New York",
+      "query": "Gerome Pygmalion and Galatea Metropolitan",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "File:Pygmalion and Galatea by Jean-Léon Gérôme (Metropolitan Museum of Art).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pygmalion_and_Galatea_by_Jean-L%C3%A9on_G%C3%A9r%C3%B4me_(Metropolitan_Museum_of_Art).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Chris Olszewski",
+        "credit": "Own work"
+      }
+    },
+    {
+      "id": "death_adonis",
+      "file": "rubens-death-of-adonis.jpg",
+      "creator": "Rubens, Peter Paul",
+      "title": "The Death of Adonis",
+      "date": "c. 1614",
+      "medium": "Oil on canvas",
+      "institution": "Israel Museum, Jerusalem",
+      "query": "Rubens Death of Adonis Israel Museum",
+      "decks": [
+        "day5"
+      ],
+      "resolved": {
+        "title": "File:Peter Paul Rubens, The Death of Adonis, ca. 1614. The Israel Museum, Jerusalem.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens,_The_Death_of_Adonis,_ca._1614._The_Israel_Museum,_Jerusalem.jpg",
+        "license": "Public domain",
+        "artist": "Peter Paul Rubens",
+        "credit": "The Israel Museum, Jerusalem"
+      }
+    },
+    {
+      "id": "golding",
+      "file": "golding-metamorphoses-1567.jpg",
+      "creator": "Ovid",
+      "title": "The XV Bookes of P. Ouidius Naso, entytuled Metamorphosis, trans. Arthur Golding, title page",
+      "date": "1567",
+      "medium": "Printed book",
+      "institution": "Wikimedia Commons",
+      "query": "Golding Ovid Metamorphoses 1567 title page",
+      "decks": [
+        "day1"
+      ],
+      "resolved": {
+        "title": "File:Metamorphoses (Ovid, 1567) - Title page illustration.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Metamorphoses_(Ovid,_1567)_-_Title_page_illustration.jpg",
+        "license": "Public domain",
+        "artist": "Ovid",
+        "credit": "Schoenberg Center for Electronic Text & Image (SCETI)"
+      }
+    }
+  ]
+}

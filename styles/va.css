@@ -1,0 +1,67 @@
+/* Venus and Adonis decks — tokens
+   paper  #fcfbfc   lily white, never cream
+   ink    #231b2b   oak-gall black with a violet cast
+   rose   #a3172f   "red as coals of glowing fire" (l. 35)
+   tyrian #5a2357   the purple of the new flower (l. 1168); Bulfinch's "Tyrian dye"
+   sap    #4f6b45   "green dropping sap" (l. 1176), used only for reader-response material
+   Type: IM Fell English (the Fell types: English printing a century after 1593) for poetry and titles;
+         Alegreya Sans for argument and apparatus. */
+:root {
+  --va-paper: #fcfbfc; --va-ink: #231b2b; --va-rose: #a3172f; --va-tyrian: #5a2357; --va-sap: #4f6b45;
+  --va-muted: #6e6474; --va-line: #e4dde6; --va-rose-wash: #f4d9de; --va-tyrian-wash: #efe6ef;
+  --va-serif: 'IM Fell English', 'Iowan Old Style', Georgia, serif;
+  --va-sans: 'Alegreya Sans', 'Gill Sans', 'Segoe UI', sans-serif;
+}
+.slidev-layout { background: var(--va-paper); color: var(--va-ink); font-family: var(--va-sans); padding: 2.1rem 3.2rem 2.4rem 3.6rem; }
+.slidev-layout h1 { font-family: var(--va-serif); font-weight: 400; font-size: 2.35rem; line-height: 1.08; color: var(--va-ink); margin-bottom: .9rem; letter-spacing: -0.005em; }
+.slidev-layout h1 + p { opacity: 1; }
+.slidev-layout h2 { font-family: var(--va-serif); font-weight: 400; font-size: 1.45rem; color: var(--va-tyrian); margin: .3rem 0 .5rem; }
+.slidev-layout h3 { font-family: var(--va-sans); font-weight: 700; font-size: .95rem; color: var(--va-rose); margin: .5rem 0 .2rem; }
+.slidev-layout p, .slidev-layout li { font-size: 1.02rem; line-height: 1.5; }
+.slidev-layout ul { list-style: none; padding-left: 0; }
+.slidev-layout ul > li { position: relative; padding-left: 1.1rem; margin: .28rem 0; }
+.slidev-layout ul > li::before { content: ''; position: absolute; left: 0; top: .62em; width: .42rem; height: .42rem; background: var(--va-rose); transform: rotate(45deg); }
+.slidev-layout ol > li { margin: .25rem 0; }
+.slidev-layout strong { color: var(--va-tyrian); }
+.slidev-layout em { font-style: italic; }
+.slidev-layout a { color: var(--va-rose); border-bottom: 1px solid currentColor; }
+.slidev-layout blockquote { border-left: 3px solid var(--va-tyrian); background: var(--va-tyrian-wash); padding: .55rem 1rem; margin: .6rem 0; font-family: var(--va-serif); font-size: 1.1rem; color: var(--va-ink); }
+.slidev-layout blockquote p { font-size: inherit; margin: 0; }
+.slidev-layout blockquote cite, .slidev-layout .cite { display: block; font-family: var(--va-sans); font-style: normal; font-size: .72rem; color: var(--va-muted); margin-top: .3rem; }
+.slidev-layout table { font-size: .82rem; border-collapse: collapse; width: 100%; }
+.slidev-layout th { text-align: left; font-weight: 700; color: var(--va-tyrian); border-bottom: 2px solid var(--va-tyrian); padding: .35rem .5rem; }
+.slidev-layout td { border-bottom: 1px solid var(--va-line); padding: .35rem .5rem; vertical-align: top; }
+.slidev-layout code { font-size: .85em; background: var(--va-tyrian-wash); color: var(--va-tyrian); padding: .05em .3em; border-radius: 2px; }
+
+/* cover: full-bleed image with a lily-white reading panel */
+.slidev-layout.cover { padding: 0; display: grid; grid-template-columns: 1fr 1fr; background: var(--va-tyrian); }
+.slidev-layout.cover h1 { font-size: 3.1rem; color: var(--va-ink); }
+.slidev-layout.cover .my-auto { margin: 0; }
+.va-cover-text { background: var(--va-paper); padding: 3rem 2.6rem 2.4rem 3.4rem; display: flex; flex-direction: column; justify-content: center; height: 100%; }
+.va-cover-img { height: 100%; overflow: hidden; }
+.va-cover-meta { font-size: .78rem; color: var(--va-muted); margin-top: 1.6rem; line-height: 1.5; }
+
+/* section dividers */
+.slidev-layout.section { background: var(--va-tyrian); color: #fff; justify-content: center; }
+.slidev-layout.section h1 { color: #fff; font-size: 2.8rem; }
+.slidev-layout.section p { color: #eadfe9; max-width: 38rem; }
+.slidev-layout.section strong { color: #fff; }
+
+/* image-left / image-right inherit the paper */
+.slidev-layout.image-right, .slidev-layout.image-left { padding-right: 2.2rem; }
+
+.slidev-layout .lede { font-size: 1.18rem; line-height: 1.45; max-width: 46rem; }
+.slidev-layout .small { font-size: .8rem; }
+.slidev-layout .muted { color: var(--va-muted); }
+.slidev-layout .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; align-items: start; }
+.slidev-layout .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; align-items: start; }
+.slidev-layout .g-6-4 { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.6rem; align-items: start; }
+.slidev-layout .note { border-left: 3px solid var(--va-rose); padding: .35rem .8rem; background: #fff; font-size: .86rem; }
+.slidev-layout .task { border: 1.5px solid var(--va-tyrian); border-radius: 4px; padding: .7rem 1rem; background: #fff; }
+.slidev-layout .task h3 { margin-top: 0; color: var(--va-tyrian); display: flex; gap: .45rem; align-items: center; }
+.slidev-layout.works-cited p, .slidev-layout.works-cited li { font-size: .7rem; line-height: 1.42; padding-left: 2.2em; text-indent: -2.2em; margin: 0 0 .42rem; }
+.slidev-layout.works-cited ul > li::before { display: none; }
+.slidev-layout .pause { display: flex; gap: .6rem; align-items: center; color: var(--va-tyrian); font-size: .95rem; margin-top: .8rem; }
+.slidev-layout.cover h1, .slidev-layout h1 { line-height: 1.08 !important; }
+.slidev-layout.cover h2 { line-height: 1.25; }
+.va-cover-img .fig, .va-cover-img .frame { height: 100% !important; }

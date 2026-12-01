@@ -1,0 +1,9 @@
+node_modules/
+dist/
+exports/
+.slidev/
+.vercel/
+.DS_Store
+__pycache__/
+canvas-source/dist/
+# keep public/images/: Vercel cannot download them for you

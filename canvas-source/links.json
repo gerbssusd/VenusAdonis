@@ -1,0 +1,6 @@
+{
+  "_readme": "Paste deployed URLs, then run: python3 build_canvas.py. Empty values render as 'link posted before class'.",
+  "day1_deck": "", "day1_video": "",
+  "day3_deck": "", "day3_video": "",
+  "day5_deck": "", "day5_video": ""
+}
