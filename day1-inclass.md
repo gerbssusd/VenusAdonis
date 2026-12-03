@@ -1,7 +1,7 @@
 ---
 theme: default
 title: Day 1 · Myth, Form, Revision
-favicon: Maxfav.png
+favicon: /images/Maxfav.png
 info: |
   Introduction to Shakespeare · Venus and Adonis unit · Day 1 (In-class edition)
   Readings: Venus and Adonis (whole poem); Bulfinch, chapter VIII.
